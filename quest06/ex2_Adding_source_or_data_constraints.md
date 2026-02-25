@@ -1,25 +1,24 @@
 ##      Objective: Force responses to be tied to given material.
 ###     Write a factual question prompt.
 ####    Prompt
-- When was the first iPhone released?
+- When was the first spaceship launched?
 ####    Result
-- The first iPhone was released on June 29, 2007.
+- The first spaceship (artificial satellite) was launched on October 4, 1957.
 **Add instructions such as:**
 - “Cite the source in your answer.”
-####    Prompt
-- If you say the first iphone was released on June 29, 2007, Cite the source in your answer.
-####    Result
-- The first iPhone was released on June 29, 2007 (Apple, 2007). Source: Apple Inc. “Apple Reinvents the Phone with iPhone.” Apple Press Release, January 9, 2007. https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/
 
+####    Result
+- the first spaceship was launched on october 4, 1957 and the site in which this information is gotten is https://www.guinnessworldrecords.com/world-records/first-artificial-satellite?utm_source=chatgpt.com
 ##      Provide a short passage and check that the answer stays within the provided text.
 **“Use only the text provided below.”**
 ###     Text
-- Hybrid cars combine a traditional internal combustion engine with an electric motor, offering several advantages over fully electric cars. First, they have longer range because they can switch between gasoline and electric power, reducing “range anxiety.” Second, hybrids can refuel quickly at any gas station, unlike electric cars that require longer charging times. Third, they are often more affordable upfront compared to electric vehicles, making them accessible to a wider audience. Finally, hybrids can reduce fuel consumption and emissions compared to conventional gasoline cars, while still providing the convenience of extended driving without reliance on charging infrastructure.
+- The first artificial satellite was Sputnik 1, which was launched on 4 October 1957 from the Tyuratam Missile Range (now known as the Baikonur Cosmodrome) in a remote part of the Kazakh SSR (then part of the Soviet Union, now Kazakhstan). It was designed and built at the OKB-1 design bureau (today known as RSC Energia), near Moscow, Russia, under the direction of Chief Designer Sergei Korolev. The satellite remained active until its batteries died 21 days after launch, and burned up on re-entry on 4 January 1958.
 ####    Prompt
-- Using only the text provided above, list two advantages of hybrid cars over fully electric cars.
+- using the text above, where was the location in which it was launched?
 ####    Result
 **According to the text, two advantages of hybrid cars over fully electric cars are:**
-- Longer range because they can switch between gasoline and electric power.
-- Quick refueling at any gas station, unlike electric cars that require longer charging times.
-##  Differences between the two outputs
-- The main difference is that a factual question with a citation allows the answer to draw on external knowledge and include extra details, while a text-limited question restricts the answer strictly to information in the provided text, ensuring adherence to the given context; additionally, the text-grounded output is clearer and more focused because it only presents information explicitly stated in the source.
+- t was launched from the Tyuratam Missile Range, which is now known as the Baikonur Cosmodrome, located in Kazakhstan (formerly part of the Soviet Union).
+
+So, the launch location was Tyuratam Missile Range (now Baikonur Cosmodrome), Kazakhstan.
+##  similarities between the two outputs
+- the differnce between the output is that the factual question produced answer to another question
